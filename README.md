@@ -80,4 +80,12 @@ WinCraft builds on the work of these open-source projects:
 - [NSIS](https://nsis.sourceforge.io/) — Nullsoft — flexible Windows installer
 - [WiX Toolset](https://wixtoolset.org/) — .NET Foundation — Windows Installer XML (MSI) packaging
 
-[![Star History](https://api.star-history.com/svg?repos=YeahOSS/WinCraft&type=Date)](https://star-history.com/#YeahOSS/WinCraft&Date)
+## ⭐ Star History
+
+<a>
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=yeahoss/wincraft&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=yeahoss/wincraft&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=yeahoss/wincraft&type=date&legend=top-left" />
+ </picture>
+</a>

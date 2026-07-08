@@ -79,5 +79,13 @@ WinCraft 建立在以下开源项目的基础之上：
 - [NSIS](https://nsis.sourceforge.io/) — Nullsoft — 灵活的 Windows 安装器
 - [WiX Toolset](https://wixtoolset.org/) — .NET Foundation — Windows Installer XML (MSI) 打包
 
-[![Star History](https://api.star-history.com/svg?repos=YeahOSS/WinCraft&type=Date)](https://star-history.com/#YeahOSS/WinCraft&Date)
+## ⭐ Star History
+
+<a>
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=yeahoss/wincraft&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=yeahoss/wincraft&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=yeahoss/wincraft&type=date&legend=top-left" />
+ </picture>
+</a>
 
